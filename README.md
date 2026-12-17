@@ -1,10 +1,22 @@
-# Alpsmee Studios website
+# Alpsmee Studios
 
-Static website for [alpsmeestudios.com](https://alpsmeestudios.com), built for GitHub Pages.
+Animated React/Vite implementation of the Alpsmee Studios landing page.
 
-## Publishing
+## Development
 
-1. Push this repository to GitHub.
-2. In **Settings → Pages**, select **Deploy from a branch**, then choose `main` and `/ (root)`.
-3. The included `CNAME` file sets the custom domain to `alpsmeestudios.com`.
-4. At GoDaddy, add the GitHub Pages DNS records listed in the GitHub Pages custom-domain documentation, then enable HTTPS in GitHub Pages once DNS has propagated.
+```bash
+npm install
+npm run dev
+```
+
+## Production build
+
+```bash
+npm run build
+```
+
+The production output is written to `dist/`. The GitHub Pages production site continues to deploy from `main`; this work is on `feature/animated-studio-website` pending approval.
+
+## Verification note
+
+`npx tsc -b` passes. In the current Windows workspace, Application Control blocks the native Rollup/Vite binary, so `npm run build` must be run in a normal Node-enabled environment before deployment.
